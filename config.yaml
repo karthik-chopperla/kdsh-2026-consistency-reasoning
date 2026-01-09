@@ -1,0 +1,36 @@
+project:
+  name: "KDSH 2026 - Long-Narrative Consistency Reasoning"
+  track: "Track A - Systems Reasoning with NLP & GenAI"
+  team: "Your Team Name"
+
+data:
+  novels_dir: "./data/novels"
+  backstories_dir: "./data/backstories"
+  metadata_file: "./data/metadata.json"
+  
+chunking:
+  strategy: "word-level"  # or "sentence-level"
+  chunk_size: 1000  # words per chunk
+  overlap: 200  # words of overlap
+
+retrieval:
+  method: "hybrid"  # bm25, semantic, or hybrid
+  top_k: 5
+  threshold: 0.3
+
+reasoning:
+  model: "openai"  # openai or anthropic
+  model_name: "gpt-3.5-turbo"
+  temperature: 0.3
+  max_tokens: 300
+  strategy: "claim_aggregation"  # or "direct"
+
+evidence:
+  extract: true
+  max_excerpts_per_claim: 3
+  excerpt_length: 300  # characters
+
+output:
+  format: "csv"  # csv format required
+  include_rationale: true
+  output_dir: "./output"

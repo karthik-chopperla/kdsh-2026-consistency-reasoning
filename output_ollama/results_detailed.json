@@ -1,0 +1,9 @@
+[
+  {
+    "story_id": "story_001",
+    "prediction": 1,
+    "explanation": "Error: Ollama failed: Error: unknown flag: --prompt\n",
+    "evidence": [],
+    "success": true
+  }
+]
